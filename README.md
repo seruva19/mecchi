@@ -78,7 +78,7 @@ And, if you're lucky, the app will be available at `http://localhost:5555/`
 
 ## Try online 
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1_hg2a_hwtsEEreQN7EQEKX4GWj5zBvZt)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/seruva19/mecchi/blob/main/mecchi.ipynb)
 <br>
 
 (I am not maintaining it, to be honest. If you have issues, please let me know).
