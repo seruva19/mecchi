@@ -4,6 +4,8 @@
 
 > [!WARNING]
 > **This project has been discontinued and is no longer maintained.** No further development or support is planned. The repository remains available for archival and reference purposes only.
+>
+> The project evolved into [**Arrietty**](https://github.com/seruva19/arrietty) — a full-featured local node-based studio for generative audio & music inference, training, and cross-backend workflows.
 
 ## Vision
 
